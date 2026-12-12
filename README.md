@@ -8,7 +8,7 @@ Backend-leaning full-stack developer. Final-year Computer Science student at Bad
 
 **[Cashier POS](https://github.com/Aboelyazed21/Cashier-System)** — offline point-of-sale and inventory for a hardware shop: 29 tables, weighted-average costing, manager-approval workflows, an audit log, and a browser build that runs with no server. [Try it](https://aboelyazed21.github.io/Cashier-System/)
 
-**[Attendify](https://github.com/Aboelyazed21/Smart-Attendance-Backend)** — university attendance with QR check-in, lecturer sessions and an admin console, on an Express and MySQL API documented end to end with OpenAPI.
+**[Attendify](https://github.com/Aboelyazed21/attendify)** — university attendance with QR check-in, lecturer sessions and an admin console, on an Express and MySQL API documented end to end with OpenAPI.
 
 ### Stack
 
