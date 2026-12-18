@@ -2,14 +2,14 @@
 
 <p align="center">
   <sub>Backend-leaning full-stack engineer · TypeScript, Node, PostgreSQL, React</sub><br>
-  <sub>Final-year Computer Science, Badr University in Assiut · graduating April 2027</sub>
+  <sub>Final-year AI and Data Management student, Badr University in Assiut · graduating April 2027</sub>
 </p>
 
 ---
 
 I build the parts of a product that have to stay correct: the data model, the API, and the interface that sits on top of it. Most of my work is TypeScript and Node on PostgreSQL or MySQL, with Python where a rule engine belongs, and Docker and CI keeping the environments honest.
 
-I am in my final year of Computer Science at Badr University in Assiut, graduating April 2027. The projects I keep coming back to are the ones with a real constraint behind them: a till that has to work with no internet, an advising system that has to follow its own bylaw, an attendance platform where a missed scan is a real absence.
+I am in my final year at Badr University in Assiut, in the School of AI and Data Management, graduating April 2027. The projects I keep coming back to are the ones with a real constraint behind them: a till that has to work with no internet, an advising system that has to follow its own bylaw, an attendance platform where a missed scan is a real absence.
 
 ### Selected work
 
