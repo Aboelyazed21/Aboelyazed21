@@ -47,7 +47,7 @@ A 40,000-record study of how engagement tracks with performance: cleaning and SQ
 ### Elsewhere
 
 <p align="center">
-  <a href="mailto:aboalazedhatem@gmail.com">Email</a> ·
+  <a href="mailto:aboelyazedhatem052@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/aboelyazzed">LinkedIn</a> ·
   <a href="https://aboelyazed21.github.io/My_Prof/">Portfolio</a> ·
   <a href="https://github.com/Aboelyazed21">GitHub</a>
